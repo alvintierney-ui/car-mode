@@ -1,0 +1,9 @@
+# Runtime state
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini
